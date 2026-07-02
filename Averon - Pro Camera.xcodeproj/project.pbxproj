@@ -1,0 +1,596 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* AveronProCameraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* AveronProCameraApp.swift */; };
+		A10000000000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* RootView.swift */; };
+		A10000000000000000000003 /* CameraAuthorizationStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* CameraAuthorizationStatus.swift */; };
+		A10000000000000000000004 /* CameraPermissionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* CameraPermissionService.swift */; };
+		A10000000000000000000005 /* CameraPermissionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* CameraPermissionViewModel.swift */; };
+		A10000000000000000000006 /* PrimaryActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* PrimaryActionButton.swift */; };
+		A10000000000000000000007 /* CameraPermissionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* CameraPermissionView.swift */; };
+		A10000000000000000000009 /* CameraSessionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* CameraSessionService.swift */; };
+		A10000000000000000000010 /* CameraPreviewState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* CameraPreviewState.swift */; };
+		A10000000000000000000011 /* CameraViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014 /* CameraViewModel.swift */; };
+		A10000000000000000000012 /* CameraPreviewRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* CameraPreviewRepresentable.swift */; };
+		A10000000000000000000013 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* CameraView.swift */; };
+		A10000000000000000000014 /* PhotoCaptureFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* PhotoCaptureFormat.swift */; };
+		A10000000000000000000015 /* CapturedPhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* CapturedPhoto.swift */; };
+		A10000000000000000000016 /* PhotoCaptureState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* PhotoCaptureState.swift */; };
+		A10000000000000000000017 /* PhotoLibraryAuthorizationStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000020 /* PhotoLibraryAuthorizationStatus.swift */; };
+		A10000000000000000000018 /* PhotoLibrarySaveState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000021 /* PhotoLibrarySaveState.swift */; };
+		A10000000000000000000019 /* PhotoLibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000022 /* PhotoLibraryService.swift */; };
+		A10000000000000000000020 /* CompositionGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000023 /* CompositionGuide.swift */; };
+		A10000000000000000000021 /* CompositionGuideColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000024 /* CompositionGuideColor.swift */; };
+		A10000000000000000000022 /* CompositionGuideRotation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000025 /* CompositionGuideRotation.swift */; };
+		A10000000000000000000023 /* CompositionGuideSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000026 /* CompositionGuideSettings.swift */; };
+		A10000000000000000000024 /* CompositionGuidePathElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000027 /* CompositionGuidePathElement.swift */; };
+		A10000000000000000000025 /* CompositionGuideStroke.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000028 /* CompositionGuideStroke.swift */; };
+		A10000000000000000000026 /* CompositionGuidePathFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000029 /* CompositionGuidePathFactory.swift */; };
+		A10000000000000000000027 /* CompositionGuideOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000030 /* CompositionGuideOverlayView.swift */; };
+		A10000000000000000000028 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000031 /* SettingsView.swift */; };
+		A10000000000000000000029 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000032 /* Assets.xcassets */; };
+		A10000000000000000000030 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000033 /* PrivacyInfo.xcprivacy */; };
+		A10000000000000000000031 /* CameraFlashMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000034 /* CameraFlashMode.swift */; };
+		A10000000000000000000032 /* CameraTimerOption.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000035 /* CameraTimerOption.swift */; };
+		A10000000000000000000033 /* CameraLens.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000036 /* CameraLens.swift */; };
+		A10000000000000000000034 /* CameraAspectRatio.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000037 /* CameraAspectRatio.swift */; };
+		A10000000000000000000035 /* PhotoAspectRatioCropper.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000038 /* PhotoAspectRatioCropper.swift */; };
+		A10000000000000000000036 /* PhotoPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000039 /* PhotoPreviewView.swift */; };
+		A10000000000000000000037 /* HorizonLevelState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000040 /* HorizonLevelState.swift */; };
+		A10000000000000000000038 /* MotionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000041 /* MotionService.swift */; };
+		A10000000000000000000039 /* HorizonLevelIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000042 /* HorizonLevelIndicatorView.swift */; };
+		A10000000000000000000040 /* HapticFeedbackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000043 /* HapticFeedbackService.swift */; };
+		A10000000000000000000041 /* WhiteBalanceMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000044 /* WhiteBalanceMode.swift */; };
+		A10000000000000000000043 /* LuminanceHistogram.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000046 /* LuminanceHistogram.swift */; };
+		A10000000000000000000044 /* WhiteBalanceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000047 /* WhiteBalanceService.swift */; };
+		A10000000000000000000046 /* HistogramService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000049 /* HistogramService.swift */; };
+		A10000000000000000000047 /* HistogramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000050 /* HistogramView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* AveronProCameraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AveronProCameraApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* CameraAuthorizationStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraAuthorizationStatus.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* CameraPermissionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPermissionService.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* CameraPermissionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPermissionViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* PrimaryActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryActionButton.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* CameraPermissionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPermissionView.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000011 /* Averon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Averon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000012 /* CameraSessionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSessionService.swift; sourceTree = "<group>"; };
+		A20000000000000000000013 /* CameraPreviewState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewState.swift; sourceTree = "<group>"; };
+		A20000000000000000000014 /* CameraViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000015 /* CameraPreviewRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewRepresentable.swift; sourceTree = "<group>"; };
+		A20000000000000000000016 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* PhotoCaptureFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoCaptureFormat.swift; sourceTree = "<group>"; };
+		A20000000000000000000018 /* CapturedPhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapturedPhoto.swift; sourceTree = "<group>"; };
+		A20000000000000000000019 /* PhotoCaptureState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoCaptureState.swift; sourceTree = "<group>"; };
+		A20000000000000000000020 /* PhotoLibraryAuthorizationStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibraryAuthorizationStatus.swift; sourceTree = "<group>"; };
+		A20000000000000000000021 /* PhotoLibrarySaveState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibrarySaveState.swift; sourceTree = "<group>"; };
+		A20000000000000000000022 /* PhotoLibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibraryService.swift; sourceTree = "<group>"; };
+		A20000000000000000000023 /* CompositionGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionGuide.swift; sourceTree = "<group>"; };
+		A20000000000000000000024 /* CompositionGuideColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionGuideColor.swift; sourceTree = "<group>"; };
+		A20000000000000000000025 /* CompositionGuideRotation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionGuideRotation.swift; sourceTree = "<group>"; };
+		A20000000000000000000026 /* CompositionGuideSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionGuideSettings.swift; sourceTree = "<group>"; };
+		A20000000000000000000027 /* CompositionGuidePathElement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionGuidePathElement.swift; sourceTree = "<group>"; };
+		A20000000000000000000028 /* CompositionGuideStroke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionGuideStroke.swift; sourceTree = "<group>"; };
+		A20000000000000000000029 /* CompositionGuidePathFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionGuidePathFactory.swift; sourceTree = "<group>"; };
+		A20000000000000000000030 /* CompositionGuideOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionGuideOverlayView.swift; sourceTree = "<group>"; };
+		A20000000000000000000031 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A20000000000000000000032 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000033 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A20000000000000000000034 /* CameraFlashMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraFlashMode.swift; sourceTree = "<group>"; };
+		A20000000000000000000035 /* CameraTimerOption.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraTimerOption.swift; sourceTree = "<group>"; };
+		A20000000000000000000036 /* CameraLens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraLens.swift; sourceTree = "<group>"; };
+		A20000000000000000000037 /* CameraAspectRatio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraAspectRatio.swift; sourceTree = "<group>"; };
+		A20000000000000000000038 /* PhotoAspectRatioCropper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoAspectRatioCropper.swift; sourceTree = "<group>"; };
+		A20000000000000000000039 /* PhotoPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPreviewView.swift; sourceTree = "<group>"; };
+		A20000000000000000000040 /* HorizonLevelState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HorizonLevelState.swift; sourceTree = "<group>"; };
+		A20000000000000000000041 /* MotionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionService.swift; sourceTree = "<group>"; };
+		A20000000000000000000042 /* HorizonLevelIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HorizonLevelIndicatorView.swift; sourceTree = "<group>"; };
+		A20000000000000000000043 /* HapticFeedbackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticFeedbackService.swift; sourceTree = "<group>"; };
+		A20000000000000000000044 /* WhiteBalanceMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhiteBalanceMode.swift; sourceTree = "<group>"; };
+		A20000000000000000000046 /* LuminanceHistogram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LuminanceHistogram.swift; sourceTree = "<group>"; };
+		A20000000000000000000047 /* WhiteBalanceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhiteBalanceService.swift; sourceTree = "<group>"; };
+		A20000000000000000000049 /* HistogramService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistogramService.swift; sourceTree = "<group>"; };
+		A20000000000000000000050 /* HistogramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistogramView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000003 /* Averon */,
+				A40000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000011 /* Averon.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* Averon */ = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000004 /* App */,
+				A40000000000000000000005 /* Features */,
+				A40000000000000000000011 /* Services */,
+				A40000000000000000000012 /* Models */,
+				A40000000000000000000013 /* Components */,
+				A40000000000000000000014 /* Extensions */,
+				A40000000000000000000015 /* Resources */,
+			);
+			path = Averon;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* AveronProCameraApp.swift */,
+				A20000000000000000000002 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000005 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000006 /* Camera */,
+				A40000000000000000000009 /* CompositionGuides */,
+				A40000000000000000000010 /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000006 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000007 /* ViewModels */,
+				A40000000000000000000008 /* Views */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000007 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000005 /* CameraPermissionViewModel.swift */,
+				A20000000000000000000014 /* CameraViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000008 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000007 /* CameraPermissionView.swift */,
+				A20000000000000000000015 /* CameraPreviewRepresentable.swift */,
+				A20000000000000000000016 /* CameraView.swift */,
+				A20000000000000000000039 /* PhotoPreviewView.swift */,
+				A20000000000000000000050 /* HistogramView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000009 /* CompositionGuides */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000027 /* CompositionGuidePathElement.swift */,
+				A20000000000000000000028 /* CompositionGuideStroke.swift */,
+				A20000000000000000000029 /* CompositionGuidePathFactory.swift */,
+				A20000000000000000000030 /* CompositionGuideOverlayView.swift */,
+			);
+			path = CompositionGuides;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000010 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000016 /* Views */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000016 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000031 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000011 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000004 /* CameraPermissionService.swift */,
+				A20000000000000000000012 /* CameraSessionService.swift */,
+				A20000000000000000000041 /* MotionService.swift */,
+				A20000000000000000000043 /* HapticFeedbackService.swift */,
+				A20000000000000000000047 /* WhiteBalanceService.swift */,
+				A20000000000000000000049 /* HistogramService.swift */,
+				A20000000000000000000038 /* PhotoAspectRatioCropper.swift */,
+				A20000000000000000000022 /* PhotoLibraryService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000012 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000003 /* CameraAuthorizationStatus.swift */,
+				A20000000000000000000013 /* CameraPreviewState.swift */,
+				A20000000000000000000034 /* CameraFlashMode.swift */,
+				A20000000000000000000035 /* CameraTimerOption.swift */,
+				A20000000000000000000036 /* CameraLens.swift */,
+				A20000000000000000000037 /* CameraAspectRatio.swift */,
+				A20000000000000000000044 /* WhiteBalanceMode.swift */,
+				A20000000000000000000040 /* HorizonLevelState.swift */,
+				A20000000000000000000046 /* LuminanceHistogram.swift */,
+				A20000000000000000000017 /* PhotoCaptureFormat.swift */,
+				A20000000000000000000018 /* CapturedPhoto.swift */,
+				A20000000000000000000019 /* PhotoCaptureState.swift */,
+				A20000000000000000000020 /* PhotoLibraryAuthorizationStatus.swift */,
+				A20000000000000000000021 /* PhotoLibrarySaveState.swift */,
+				A20000000000000000000023 /* CompositionGuide.swift */,
+				A20000000000000000000024 /* CompositionGuideColor.swift */,
+				A20000000000000000000025 /* CompositionGuideRotation.swift */,
+				A20000000000000000000026 /* CompositionGuideSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000013 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000006 /* PrimaryActionButton.swift */,
+				A20000000000000000000042 /* HorizonLevelIndicatorView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000014 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000015 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000010 /* Info.plist */,
+				A20000000000000000000033 /* PrivacyInfo.xcprivacy */,
+				A20000000000000000000032 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* Averon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000002 /* Build configuration list for PBXNativeTarget "Averon" */;
+			buildPhases = (
+				A60000000000000000000001 /* Sources */,
+				A30000000000000000000001 /* Frameworks */,
+				A70000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Averon;
+			productName = Averon;
+			productReference = A20000000000000000000011 /* Averon.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A80000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = A90000000000000000000001 /* Build configuration list for PBXProject "Averon - Pro Camera" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A40000000000000000000001;
+			productRefGroup = A40000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* Averon */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A70000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000029 /* Assets.xcassets in Resources */,
+				A10000000000000000000030 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* AveronProCameraApp.swift in Sources */,
+				A10000000000000000000002 /* RootView.swift in Sources */,
+				A10000000000000000000003 /* CameraAuthorizationStatus.swift in Sources */,
+				A10000000000000000000004 /* CameraPermissionService.swift in Sources */,
+				A10000000000000000000005 /* CameraPermissionViewModel.swift in Sources */,
+				A10000000000000000000006 /* PrimaryActionButton.swift in Sources */,
+				A10000000000000000000007 /* CameraPermissionView.swift in Sources */,
+				A10000000000000000000009 /* CameraSessionService.swift in Sources */,
+				A10000000000000000000010 /* CameraPreviewState.swift in Sources */,
+				A10000000000000000000011 /* CameraViewModel.swift in Sources */,
+				A10000000000000000000012 /* CameraPreviewRepresentable.swift in Sources */,
+				A10000000000000000000013 /* CameraView.swift in Sources */,
+				A10000000000000000000014 /* PhotoCaptureFormat.swift in Sources */,
+				A10000000000000000000015 /* CapturedPhoto.swift in Sources */,
+				A10000000000000000000016 /* PhotoCaptureState.swift in Sources */,
+				A10000000000000000000017 /* PhotoLibraryAuthorizationStatus.swift in Sources */,
+				A10000000000000000000018 /* PhotoLibrarySaveState.swift in Sources */,
+				A10000000000000000000019 /* PhotoLibraryService.swift in Sources */,
+				A10000000000000000000020 /* CompositionGuide.swift in Sources */,
+				A10000000000000000000021 /* CompositionGuideColor.swift in Sources */,
+				A10000000000000000000022 /* CompositionGuideRotation.swift in Sources */,
+				A10000000000000000000023 /* CompositionGuideSettings.swift in Sources */,
+				A10000000000000000000024 /* CompositionGuidePathElement.swift in Sources */,
+				A10000000000000000000025 /* CompositionGuideStroke.swift in Sources */,
+				A10000000000000000000026 /* CompositionGuidePathFactory.swift in Sources */,
+				A10000000000000000000027 /* CompositionGuideOverlayView.swift in Sources */,
+				A10000000000000000000028 /* SettingsView.swift in Sources */,
+				A10000000000000000000031 /* CameraFlashMode.swift in Sources */,
+				A10000000000000000000032 /* CameraTimerOption.swift in Sources */,
+				A10000000000000000000033 /* CameraLens.swift in Sources */,
+				A10000000000000000000034 /* CameraAspectRatio.swift in Sources */,
+				A10000000000000000000035 /* PhotoAspectRatioCropper.swift in Sources */,
+				A10000000000000000000036 /* PhotoPreviewView.swift in Sources */,
+				A10000000000000000000037 /* HorizonLevelState.swift in Sources */,
+				A10000000000000000000038 /* MotionService.swift in Sources */,
+				A10000000000000000000039 /* HorizonLevelIndicatorView.swift in Sources */,
+				A10000000000000000000040 /* HapticFeedbackService.swift in Sources */,
+				A10000000000000000000041 /* WhiteBalanceMode.swift in Sources */,
+				A10000000000000000000043 /* LuminanceHistogram.swift in Sources */,
+				A10000000000000000000044 /* WhiteBalanceService.swift in Sources */,
+				A10000000000000000000046 /* HistogramService.swift in Sources */,
+				A10000000000000000000047 /* HistogramView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A91000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A91000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES_AGGRESSIVE;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A91000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = HN5PX39M8N;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Averon/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.istiaquehossain.averon;
+				PRODUCT_NAME = Averon;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A91000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = HN5PX39M8N;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Averon/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.istiaquehossain.averon;
+				PRODUCT_NAME = Averon;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A90000000000000000000001 /* Build configuration list for PBXProject "Averon - Pro Camera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A91000000000000000000001 /* Debug */,
+				A91000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000002 /* Build configuration list for PBXNativeTarget "Averon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A91000000000000000000003 /* Debug */,
+				A91000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A80000000000000000000001 /* Project object */;
+}
