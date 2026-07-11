@@ -2,6 +2,45 @@
 
 Averon - Pro Camera is a free, no-ads, no-subscription camera app focused on clean photography and professional composition guides.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/01-portrait-rule-of-thirds.png" alt="Averon portrait camera view with Rule of Thirds guide" width="260">
+      <br>
+      <sub>Rule of Thirds</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/02-portrait-symmetry.png.png" alt="Averon portrait camera view with Symmetry guide" width="260">
+      <br>
+      <sub>Symmetry</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/03-portrait-fill-the-frame.png" alt="Averon portrait camera view with Fill the Frame guide" width="260">
+      <br>
+      <sub>Fill the Frame</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/04-portrait-golden-triangles.png" alt="Averon portrait camera view with Golden Triangles guide" width="260">
+      <br>
+      <sub>Golden Triangles</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/05-landscape-fibonacci-spiral.png" alt="Averon landscape camera view with Fibonacci Spiral guide" width="360">
+      <br>
+      <sub>Fibonacci Spiral</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/06-landscape-rule-of-thirds.png" alt="Averon landscape camera view with Rule of Thirds guide" width="360">
+      <br>
+      <sub>Landscape Rule of Thirds</sub>
+    </td>
+  </tr>
+</table>
+
 ## Logo and Branding Assets
 
 The project includes official Averon logo files in the root `Logo/` folder.
